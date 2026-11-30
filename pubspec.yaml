@@ -1,0 +1,17 @@
+name: projeto
+description: DevSchool - aprenda a programar de forma simples.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.0
+  path: ^1.8.0
+  crypto: ^3.0.0
+
+flutter:
+  uses-material-design: true
